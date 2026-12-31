@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+    @apply bg-[#f6f5f1] text-stone-900 dark:bg-[#141413] dark:text-[#f2f1ec] transition-colors duration-200;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-stone-100 dark:bg-[#1a1a18];
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-300 dark:bg-[#3a3a34] rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-stone-400 dark:bg-[#52524a];
+}
+
+/* Tasteful editorial entrance animations */
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-28px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translate3d(28px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slideInFromBottom {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.anim-from-left {
+  animation: slideInFromLeft 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-from-right {
+  animation: slideInFromRight 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-from-bottom {
+  animation: slideInFromBottom 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-delay-1 {
+  animation-delay: 0.16s;
+}
+
+.anim-delay-2 {
+  animation-delay: 0.34s;
+}
+
+.anim-delay-3 {
+  animation-delay: 0.52s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-from-left,
+  .anim-from-right,
+  .anim-from-bottom {
+    animation: none;
+  }
+}
+
+/* Subtle warm brass highlight text */
+.brass-text {
+  color: #c8a96e;
+}
+
+/* Print Styles for Professional Architectural 2D / 3D Sheets */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}

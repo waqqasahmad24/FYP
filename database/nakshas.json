@@ -1,0 +1,4032 @@
+[
+  {
+    "_id": "naksha_3m_1",
+    "id": "218f522e-dac7-4d2c-a9a7-77cc94aa139e",
+    "name": "3 Marla Modern Compact House (Peshawar) — Option 1",
+    "plotSizeMarla": 3,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "3 Marla Modern Compact House (Peshawar)",
+      "plotWidth": 20,
+      "plotLength": 40.8,
+      "plotSize": 3,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": false,
+      "storeRoom": false,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "compact_car",
+      "setbacks": {
+        "front": 0,
+        "rear": 3,
+        "left": 0,
+        "right": 2.5
+      }
+    },
+    "candidateIndex": 1,
+    "rankScore": 95,
+    "feasibilityStatus": "needs_improvement",
+    "coveredAreaSqft": 539.05,
+    "usableAreaSqft": 661.5,
+    "plotAreaSqft": 816,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 20,
+        "length": 40.8,
+        "size": 3,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 816
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 3,
+        "left": 0,
+        "right": 2.5
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 3,
+        "width": 17.5,
+        "length": 27.27
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 10,
+          "y": 30.27,
+          "width": 10,
+          "length": 10.53,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 3,
+          "width": 7.7,
+          "length": 5.9,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 3.85,
+              "y": 8.9,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 3.85,
+              "y": 3,
+              "length": 3.7,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 7.7,
+          "y": 3,
+          "width": 9.8,
+          "length": 5.9,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 12.6,
+              "y": 8.9,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 12.6,
+              "y": 3,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 17.5,
+              "y": 5.95,
+              "length": 2.83,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 8.9,
+          "width": 3.54,
+          "length": 4.6,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 1.77,
+              "y": 13.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 12.99,
+          "y": 8.9,
+          "width": 4.51,
+          "length": 4.6,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 15.25,
+              "y": 13.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 17.5,
+              "y": 11.2,
+              "length": 2.21,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 0,
+          "y": 13.5,
+          "width": 5.95,
+          "length": 9.56,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 2.98,
+              "y": 23.06,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge",
+          "type": "lounge",
+          "x": 5.95,
+          "y": 13.5,
+          "width": 11.55,
+          "length": 9.56,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 11.73,
+              "y": 23.06,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 17.5,
+              "y": 18.28,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 23.06,
+          "width": 10.5,
+          "length": 7.21,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.25,
+              "y": 30.27,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 5.25,
+              "y": 30.27,
+              "length": 5.46,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 10.5,
+          "y": 23.06,
+          "width": 7,
+          "length": 7.21,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 14,
+              "y": 30.27,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        }
+      ],
+      "stairs": {
+        "x": 11,
+        "y": 23.66,
+        "width": 6,
+        "length": 6.2,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (3')",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "length": 3
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (2.5')",
+          "x": 17.5,
+          "y": 3,
+          "width": 2.5,
+          "length": 27.27
+        }
+      ],
+      "doors": [
+        {
+          "x": 3.85,
+          "y": 8.9,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 12.6,
+          "y": 8.9,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 1.77,
+          "y": 13.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 15.25,
+          "y": 13.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 2.98,
+          "y": 23.06,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 11.73,
+          "y": 23.06,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 5.25,
+          "y": 30.27,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 14,
+          "y": 30.27,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 3.85,
+          "y": 3,
+          "length": 3.7,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 12.6,
+          "y": 3,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 17.5,
+          "y": 5.95,
+          "length": 2.83,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 17.5,
+          "y": 11.2,
+          "length": 2.21,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 17.5,
+          "y": 18.28,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 5.25,
+          "y": 30.27,
+          "length": 5.46,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 0,
+        "kitchenPosition": "left",
+        "mirrored": false,
+        "splitRatio": 0.44,
+        "bedDepthRatio": 0.36,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "needs_improvement",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": false,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 816,
+        "usableAreaSqft": 661.5,
+        "coveredAreaSqft": 539.05,
+        "coveragePercent": 66.06
+      },
+      "errors": [],
+      "warnings": [
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bedroom_1",
+          "message": "Room 'Master Bedroom' (7.7' × 5.9') is below recommended minimum (8' × 8')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bedroom_2",
+          "message": "Room 'Bedroom 2' (9.8' × 5.9') is below recommended minimum (8' × 8')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bath_1",
+          "message": "Room 'Bath 1' (3.5' × 4.6') is below recommended minimum (4' × 4.5')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "drawing_1",
+          "message": "Room 'Drawing Room' (10.5' × 7.2') is below recommended minimum (9' × 9')."
+        }
+      ],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "3-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-1-1"
+    ],
+    "createdAt": "2026-12-26T08:09:53.118Z",
+    "updatedAt": "2026-12-26T08:09:53.125Z"
+  },
+  {
+    "_id": "naksha_3m_2",
+    "id": "4efb5cc8-3d65-487e-bbe7-11624902fdda",
+    "name": "3 Marla Modern Compact House (Peshawar) — Option 2",
+    "plotSizeMarla": 3,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "3 Marla Modern Compact House (Peshawar)",
+      "plotWidth": 20,
+      "plotLength": 40.8,
+      "plotSize": 3,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": false,
+      "storeRoom": false,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "compact_car",
+      "setbacks": {
+        "front": 0,
+        "rear": 3,
+        "left": 0,
+        "right": 2.5
+      }
+    },
+    "candidateIndex": 2,
+    "rankScore": 82,
+    "feasibilityStatus": "needs_improvement",
+    "coveredAreaSqft": 535.68,
+    "usableAreaSqft": 661.5,
+    "plotAreaSqft": 816,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 20,
+        "length": 40.8,
+        "size": 3,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 816
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 3,
+        "left": 0,
+        "right": 2.5
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 3,
+        "width": 17.5,
+        "length": 26.82
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 10,
+          "y": 29.82,
+          "width": 10,
+          "length": 10.98,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 3,
+          "width": 9.28,
+          "length": 5.9,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 4.64,
+              "y": 8.9,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 4.64,
+              "y": 3,
+              "length": 4.45,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 9.28,
+          "y": 3,
+          "width": 8.22,
+          "length": 5.9,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 13.39,
+              "y": 8.9,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 13.39,
+              "y": 3,
+              "length": 3.95,
+              "orientation": "h"
+            },
+            {
+              "x": 17.5,
+              "y": 5.95,
+              "length": 2.83,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 8.9,
+          "width": 4.27,
+          "length": 4.6,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 2.13,
+              "y": 13.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 13.72,
+          "y": 8.9,
+          "width": 3.78,
+          "length": 4.6,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 15.61,
+              "y": 13.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 17.5,
+              "y": 11.2,
+              "length": 2.21,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge",
+          "type": "lounge",
+          "x": 0,
+          "y": 13.5,
+          "width": 11.55,
+          "length": 8.81,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.78,
+              "y": 22.31,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 11.55,
+          "y": 13.5,
+          "width": 5.95,
+          "length": 8.81,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 14.53,
+              "y": 22.31,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 17.5,
+              "y": 17.91,
+              "length": 4.23,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 22.31,
+          "width": 10.5,
+          "length": 7.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.25,
+              "y": 29.82,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 5.25,
+              "y": 29.82,
+              "length": 5.46,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 10.5,
+          "y": 22.31,
+          "width": 7,
+          "length": 7.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 14,
+              "y": 29.82,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        }
+      ],
+      "stairs": {
+        "x": 11,
+        "y": 22.91,
+        "width": 6,
+        "length": 6.31,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (3')",
+          "x": 0,
+          "y": 0,
+          "width": 20,
+          "length": 3
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (2.5')",
+          "x": 17.5,
+          "y": 3,
+          "width": 2.5,
+          "length": 26.82
+        }
+      ],
+      "doors": [
+        {
+          "x": 4.64,
+          "y": 8.9,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 13.39,
+          "y": 8.9,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 2.13,
+          "y": 13.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 15.61,
+          "y": 13.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 5.78,
+          "y": 22.31,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 14.53,
+          "y": 22.31,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 5.25,
+          "y": 29.82,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 14,
+          "y": 29.82,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 4.64,
+          "y": 3,
+          "length": 4.45,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 13.39,
+          "y": 3,
+          "length": 3.95,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 17.5,
+          "y": 5.95,
+          "length": 2.83,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 17.5,
+          "y": 11.2,
+          "length": 2.21,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 17.5,
+          "y": 17.91,
+          "length": 4.23,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 5.25,
+          "y": 29.82,
+          "length": 5.46,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 1,
+        "kitchenPosition": "right",
+        "mirrored": false,
+        "splitRatio": 0.53,
+        "bedDepthRatio": 0.39,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "needs_improvement",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": false,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 816,
+        "usableAreaSqft": 661.5,
+        "coveredAreaSqft": 535.68,
+        "coveragePercent": 65.65
+      },
+      "errors": [],
+      "warnings": [
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bedroom_1",
+          "message": "Room 'Master Bedroom' (9.3' × 5.9') is below recommended minimum (8' × 8')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bedroom_2",
+          "message": "Room 'Bedroom 2' (8.2' × 5.9') is below recommended minimum (8' × 8')."
+        },
+        {
+          "code": "BELOW_MIN_AREA",
+          "roomId": "bath_1",
+          "message": "Room 'Bath 1' area (19.6 sq.ft) is below recommended minimum (20 sq.ft)."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "bath_2",
+          "message": "Room 'Bath 2' (3.8' × 4.6') is below recommended minimum (4' × 4.5')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "lounge_1",
+          "message": "Room 'TV Lounge' (11.6' × 8.8') is below recommended minimum (9' × 9')."
+        },
+        {
+          "code": "BELOW_MIN_DIMENSION",
+          "roomId": "drawing_1",
+          "message": "Room 'Drawing Room' (10.5' × 7.5') is below recommended minimum (9' × 9')."
+        }
+      ],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "3-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-1-2"
+    ],
+    "createdAt": "2026-12-26T08:09:53.125Z",
+    "updatedAt": "2026-12-26T08:09:53.125Z"
+  },
+  {
+    "_id": "naksha_5m_1",
+    "id": "507f6146-fbb5-4d30-893a-39f1fc39d3fd",
+    "name": "5 Marla Hayatabad Family House — Option 1",
+    "plotSizeMarla": 5,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "5 Marla Hayatabad Family House",
+      "plotWidth": 25,
+      "plotLength": 54.4,
+      "plotSize": 5,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": false,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 4,
+        "left": 0,
+        "right": 3
+      }
+    },
+    "candidateIndex": 1,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 925.01,
+    "usableAreaSqft": 1108.8,
+    "plotAreaSqft": 1360,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 25,
+        "length": 54.4,
+        "size": 5,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 1360
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 4,
+        "left": 0,
+        "right": 3
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 4,
+        "width": 22,
+        "length": 38.18
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 13.5,
+          "y": 42.18,
+          "width": 11.5,
+          "length": 12.22,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "front_setback",
+          "name": "Front Terrace",
+          "type": "lawn_strip",
+          "x": 0,
+          "y": 50.4,
+          "width": 13.5,
+          "length": 4,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 4,
+          "width": 9.68,
+          "length": 9.07,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 4.84,
+              "y": 13.07,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 4.84,
+              "y": 4,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 9.68,
+          "y": 4,
+          "width": 12.32,
+          "length": 9.07,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 15.84,
+              "y": 13.07,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 15.84,
+              "y": 4,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 22,
+              "y": 8.54,
+              "length": 4.35,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 13.07,
+          "width": 4.45,
+          "length": 4.67,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 2.23,
+              "y": 17.74,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 16.33,
+          "y": 13.07,
+          "width": 5.67,
+          "length": 4.67,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 19.17,
+              "y": 17.74,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 22,
+              "y": 15.41,
+              "length": 2.24,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 0,
+          "y": 17.74,
+          "width": 7.48,
+          "length": 13.93,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 3.74,
+              "y": 31.67,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 7.48,
+          "y": 17.74,
+          "width": 14.52,
+          "length": 13.93,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 14.74,
+              "y": 31.67,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 22,
+              "y": 24.71,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 31.67,
+          "width": 13.2,
+          "length": 10.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 6.6,
+              "y": 42.18,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 6.6,
+              "y": 42.18,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 13.2,
+          "y": 31.67,
+          "width": 8.8,
+          "length": 10.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 17.6,
+              "y": 42.18,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        }
+      ],
+      "stairs": {
+        "x": 13.7,
+        "y": 32.27,
+        "width": 7.8,
+        "length": 9.31,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (4')",
+          "x": 0,
+          "y": 0,
+          "width": 25,
+          "length": 4
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (3')",
+          "x": 22,
+          "y": 4,
+          "width": 3,
+          "length": 38.18
+        }
+      ],
+      "doors": [
+        {
+          "x": 4.84,
+          "y": 13.07,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 15.84,
+          "y": 13.07,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 2.23,
+          "y": 17.74,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 19.17,
+          "y": 17.74,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 3.74,
+          "y": 31.67,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 14.74,
+          "y": 31.67,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 6.6,
+          "y": 42.18,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 17.6,
+          "y": 42.18,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 4.84,
+          "y": 4,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 15.84,
+          "y": 4,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 22,
+          "y": 8.54,
+          "length": 4.35,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 22,
+          "y": 15.41,
+          "length": 2.24,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 22,
+          "y": 24.71,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 6.6,
+          "y": 42.18,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 0,
+        "kitchenPosition": "left",
+        "mirrored": false,
+        "splitRatio": 0.44,
+        "bedDepthRatio": 0.36,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 1360,
+        "usableAreaSqft": 1108.8,
+        "coveredAreaSqft": 925.01,
+        "coveragePercent": 68.02
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "5-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-2-1"
+    ],
+    "createdAt": "2026-12-26T08:09:53.127Z",
+    "updatedAt": "2026-12-26T08:09:53.127Z"
+  },
+  {
+    "_id": "naksha_5m_2",
+    "id": "5d8615be-e468-4598-a053-62c768f8ffac",
+    "name": "5 Marla Hayatabad Family House — Option 2",
+    "plotSizeMarla": 5,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "5 Marla Hayatabad Family House",
+      "plotWidth": 25,
+      "plotLength": 54.4,
+      "plotSize": 5,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": false,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 4,
+        "left": 0,
+        "right": 3
+      }
+    },
+    "candidateIndex": 2,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 916.46,
+    "usableAreaSqft": 1108.8,
+    "plotAreaSqft": 1360,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 25,
+        "length": 54.4,
+        "size": 5,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 1360
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 4,
+        "left": 0,
+        "right": 3
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 4,
+        "width": 22,
+        "length": 37.66
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 13.5,
+          "y": 41.66,
+          "width": 11.5,
+          "length": 12.74,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "front_setback",
+          "name": "Front Terrace",
+          "type": "lawn_strip",
+          "x": 0,
+          "y": 50.4,
+          "width": 13.5,
+          "length": 4,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 4,
+          "width": 11.66,
+          "length": 9.57,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.83,
+              "y": 13.57,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 5.83,
+              "y": 4,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 11.66,
+          "y": 4,
+          "width": 10.34,
+          "length": 9.57,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 16.83,
+              "y": 13.57,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 16.83,
+              "y": 4,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 22,
+              "y": 8.79,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 13.57,
+          "width": 5.36,
+          "length": 4.93,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 2.68,
+              "y": 18.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 17.24,
+          "y": 13.57,
+          "width": 4.76,
+          "length": 4.93,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 19.62,
+              "y": 18.5,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 22,
+              "y": 16.04,
+              "length": 2.37,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 0,
+          "y": 18.5,
+          "width": 14.52,
+          "length": 12.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 7.26,
+              "y": 31.01,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 14.52,
+          "y": 18.5,
+          "width": 7.48,
+          "length": 12.51,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 18.26,
+              "y": 31.01,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 22,
+              "y": 24.76,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 31.01,
+          "width": 13.2,
+          "length": 10.65,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 6.6,
+              "y": 41.66,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 6.6,
+              "y": 41.66,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 13.2,
+          "y": 31.01,
+          "width": 8.8,
+          "length": 10.65,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 17.6,
+              "y": 41.66,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        }
+      ],
+      "stairs": {
+        "x": 13.7,
+        "y": 31.61,
+        "width": 7.8,
+        "length": 9.45,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (4')",
+          "x": 0,
+          "y": 0,
+          "width": 25,
+          "length": 4
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (3')",
+          "x": 22,
+          "y": 4,
+          "width": 3,
+          "length": 37.66
+        }
+      ],
+      "doors": [
+        {
+          "x": 5.83,
+          "y": 13.57,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 16.83,
+          "y": 13.57,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 2.68,
+          "y": 18.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 19.62,
+          "y": 18.5,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 7.26,
+          "y": 31.01,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 18.26,
+          "y": 31.01,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 6.6,
+          "y": 41.66,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 17.6,
+          "y": 41.66,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 5.83,
+          "y": 4,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 16.83,
+          "y": 4,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 22,
+          "y": 8.79,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 22,
+          "y": 16.04,
+          "length": 2.37,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 22,
+          "y": 24.76,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        },
+        {
+          "x": 6.6,
+          "y": 41.66,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 1,
+        "kitchenPosition": "right",
+        "mirrored": false,
+        "splitRatio": 0.53,
+        "bedDepthRatio": 0.39,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 1360,
+        "usableAreaSqft": 1108.8,
+        "coveredAreaSqft": 916.46,
+        "coveragePercent": 67.39
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "5-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-2-2"
+    ],
+    "createdAt": "2026-12-26T08:09:53.127Z",
+    "updatedAt": "2026-12-26T08:09:53.127Z"
+  },
+  {
+    "_id": "naksha_7m_1",
+    "id": "de058dec-fad7-4ab6-9ea4-cb1f8b72e799",
+    "name": "7 Marla Regi Model Town House — Option 1",
+    "plotSizeMarla": 7,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "7 Marla Regi Model Town House",
+      "plotWidth": 30,
+      "plotLength": 63.5,
+      "plotSize": 7,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": true,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 4.5,
+        "left": 0,
+        "right": 3
+      }
+    },
+    "candidateIndex": 1,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 1323.86,
+    "usableAreaSqft": 1593,
+    "plotAreaSqft": 1905,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 30,
+        "length": 63.5,
+        "size": 7,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 1905
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 4.5,
+        "left": 0,
+        "right": 3
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 4.5,
+        "width": 27,
+        "length": 45.37
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 16.5,
+          "y": 49.87,
+          "width": 13.5,
+          "length": 13.63,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "front_setback",
+          "name": "Front Terrace",
+          "type": "lawn_strip",
+          "x": 0,
+          "y": 59.5,
+          "width": 16.5,
+          "length": 4,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 4.5,
+          "width": 11.88,
+          "length": 10.78,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.94,
+              "y": 15.28,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 5.94,
+              "y": 4.5,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 11.88,
+          "y": 4.5,
+          "width": 15.12,
+          "length": 10.78,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 19.44,
+              "y": 15.28,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 19.44,
+              "y": 4.5,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 27,
+              "y": 9.89,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 15.28,
+          "width": 5.46,
+          "length": 5.55,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 2.73,
+              "y": 20.83,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 20.8,
+          "y": 15.28,
+          "width": 6.2,
+          "length": 5.55,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 23.9,
+              "y": 20.83,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 27,
+              "y": 18.06,
+              "length": 2.66,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "bedroom_3",
+          "name": "Bedroom 3",
+          "type": "bedroom",
+          "x": 0,
+          "y": 20.83,
+          "width": 9.99,
+          "length": 16.55,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5,
+              "y": 37.38,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [],
+          "bedSize": "queen",
+          "headboardWall": "left"
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 9.99,
+          "y": 20.83,
+          "width": 11.34,
+          "length": 16.55,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 15.66,
+              "y": 37.38,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 21.33,
+          "y": 20.83,
+          "width": 5.67,
+          "length": 16.55,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 24.17,
+              "y": 37.38,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 37.38,
+          "width": 15.66,
+          "length": 12.49,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 7.83,
+              "y": 49.87,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 7.83,
+              "y": 49.87,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 15.66,
+          "y": 37.38,
+          "width": 11.34,
+          "length": 12.49,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 21.33,
+              "y": 49.87,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 27,
+              "y": 43.63,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        }
+      ],
+      "stairs": {
+        "x": 21.83,
+        "y": 21.43,
+        "width": 4.67,
+        "length": 15.35,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (4.5')",
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "length": 4.5
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (3')",
+          "x": 27,
+          "y": 4.5,
+          "width": 3,
+          "length": 45.37
+        }
+      ],
+      "doors": [
+        {
+          "x": 5.94,
+          "y": 15.28,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 19.44,
+          "y": 15.28,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 2.73,
+          "y": 20.83,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 23.9,
+          "y": 20.83,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 5,
+          "y": 37.38,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_3"
+        },
+        {
+          "x": 15.66,
+          "y": 37.38,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 24.17,
+          "y": 37.38,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        },
+        {
+          "x": 7.83,
+          "y": 49.87,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 21.33,
+          "y": 49.87,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 5.94,
+          "y": 4.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 19.44,
+          "y": 4.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 27,
+          "y": 9.89,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 27,
+          "y": 18.06,
+          "length": 2.66,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 7.83,
+          "y": 49.87,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 27,
+          "y": 43.63,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 0,
+        "kitchenPosition": "left",
+        "mirrored": false,
+        "splitRatio": 0.44,
+        "bedDepthRatio": 0.36,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 1905,
+        "usableAreaSqft": 1593,
+        "coveredAreaSqft": 1323.86,
+        "coveragePercent": 69.49
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "7-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-3-1"
+    ],
+    "createdAt": "2026-12-26T08:09:53.131Z",
+    "updatedAt": "2026-12-26T08:09:53.131Z"
+  },
+  {
+    "_id": "naksha_7m_2",
+    "id": "33891299-a542-4821-95f6-43d6aff454a7",
+    "name": "7 Marla Regi Model Town House — Option 2",
+    "plotSizeMarla": 7,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "7 Marla Regi Model Town House",
+      "plotWidth": 30,
+      "plotLength": 63.5,
+      "plotSize": 7,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": true,
+      "wantsGallery": true,
+      "wantsGarden": false,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 4.5,
+        "left": 0,
+        "right": 3
+      }
+    },
+    "candidateIndex": 2,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 1313.5,
+    "usableAreaSqft": 1593,
+    "plotAreaSqft": 1905,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 30,
+        "length": 63.5,
+        "size": 7,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 1905
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 4.5,
+        "left": 0,
+        "right": 3
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 4.5,
+        "width": 27,
+        "length": 44.79
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 16.5,
+          "y": 49.29,
+          "width": 13.5,
+          "length": 14.21,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 1
+        },
+        {
+          "id": "front_setback",
+          "name": "Front Terrace",
+          "type": "lawn_strip",
+          "x": 0,
+          "y": 59.5,
+          "width": 16.5,
+          "length": 4,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 4.5,
+          "width": 14.31,
+          "length": 11.38,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 7.16,
+              "y": 15.88,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 7.16,
+              "y": 4.5,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 14.31,
+          "y": 4.5,
+          "width": 12.69,
+          "length": 11.38,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 20.66,
+              "y": 15.88,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 20.66,
+              "y": 4.5,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 27,
+              "y": 10.19,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 15.88,
+          "width": 6.2,
+          "length": 5.86,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 3.1,
+              "y": 21.74,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 21.16,
+          "y": 15.88,
+          "width": 5.84,
+          "length": 5.86,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 24.08,
+              "y": 21.74,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 27,
+              "y": 18.81,
+              "length": 2.81,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "bedroom_3",
+          "name": "Bedroom 3",
+          "type": "bedroom",
+          "x": 0,
+          "y": 21.74,
+          "width": 9.99,
+          "length": 14.88,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5,
+              "y": 36.62,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [],
+          "bedSize": "queen",
+          "headboardWall": "left"
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 9.99,
+          "y": 21.74,
+          "width": 11.34,
+          "length": 14.88,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 15.66,
+              "y": 36.62,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 21.33,
+          "y": 21.74,
+          "width": 5.67,
+          "length": 14.88,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 24.17,
+              "y": 36.62,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 36.62,
+          "width": 15.66,
+          "length": 12.67,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 7.83,
+              "y": 49.29,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 7.83,
+              "y": 49.29,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 15.66,
+          "y": 36.62,
+          "width": 11.34,
+          "length": 12.67,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 21.33,
+              "y": 49.29,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 27,
+              "y": 42.96,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        }
+      ],
+      "stairs": {
+        "x": 21.83,
+        "y": 22.34,
+        "width": 4.67,
+        "length": 13.68,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (4.5')",
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "length": 4.5
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (3')",
+          "x": 27,
+          "y": 4.5,
+          "width": 3,
+          "length": 44.79
+        }
+      ],
+      "doors": [
+        {
+          "x": 7.16,
+          "y": 15.88,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 20.66,
+          "y": 15.88,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 3.1,
+          "y": 21.74,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 24.08,
+          "y": 21.74,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 5,
+          "y": 36.62,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_3"
+        },
+        {
+          "x": 15.66,
+          "y": 36.62,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 24.17,
+          "y": 36.62,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        },
+        {
+          "x": 7.83,
+          "y": 49.29,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 21.33,
+          "y": 49.29,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 7.16,
+          "y": 4.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 20.66,
+          "y": 4.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 27,
+          "y": 10.19,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 27,
+          "y": 18.81,
+          "length": 2.81,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 7.83,
+          "y": 49.29,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 27,
+          "y": 42.96,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 1,
+        "kitchenPosition": "right",
+        "mirrored": false,
+        "splitRatio": 0.53,
+        "bedDepthRatio": 0.39,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 1905,
+        "usableAreaSqft": 1593,
+        "coveredAreaSqft": 1313.5,
+        "coveragePercent": 68.95
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "7-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-3-2"
+    ],
+    "createdAt": "2026-12-26T08:09:53.131Z",
+    "updatedAt": "2026-12-26T08:09:53.131Z"
+  },
+  {
+    "_id": "naksha_10m_1",
+    "id": "6634641c-75e1-466b-9ba5-1c27a584f470",
+    "name": "10 Marla Corner Garden Villa — Option 1",
+    "plotSizeMarla": 10,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "10 Marla Corner Garden Villa",
+      "plotWidth": 35,
+      "plotLength": 77.7,
+      "plotSize": 10,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": true,
+      "wantsGallery": true,
+      "wantsGarden": true,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 5.5,
+        "left": 0,
+        "right": 4.5
+      }
+    },
+    "candidateIndex": 1,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 1864.09,
+    "usableAreaSqft": 2202.1,
+    "plotAreaSqft": 2719.5,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 35,
+        "length": 77.7,
+        "size": 10,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 2719.5
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 5.5,
+        "left": 0,
+        "right": 4.5
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 5.5,
+        "width": 30.5,
+        "length": 57.16
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 19.5,
+          "y": 62.66,
+          "width": 15.5,
+          "length": 15.04,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 2
+        },
+        {
+          "id": "garden",
+          "name": "Front Garden",
+          "type": "garden",
+          "x": 0,
+          "y": 62.66,
+          "width": 19.5,
+          "length": 15.04,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 5.5,
+          "width": 13.42,
+          "length": 14.38,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 6.71,
+              "y": 19.88,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 6.71,
+              "y": 5.5,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 13.42,
+          "y": 5.5,
+          "width": 17.08,
+          "length": 14.38,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 21.96,
+              "y": 19.88,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 21.96,
+              "y": 5.5,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 30.5,
+              "y": 12.69,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 19.88,
+          "width": 6.17,
+          "length": 6.2,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 3.09,
+              "y": 26.08,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 24.3,
+          "y": 19.88,
+          "width": 6.2,
+          "length": 6.2,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 27.4,
+              "y": 26.08,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 30.5,
+              "y": 22.98,
+              "length": 2.98,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "bedroom_3",
+          "name": "Bedroom 3",
+          "type": "bedroom",
+          "x": 0,
+          "y": 26.08,
+          "width": 11.29,
+          "length": 20.85,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.65,
+              "y": 46.93,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [],
+          "bedSize": "queen",
+          "headboardWall": "left"
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 11.29,
+          "y": 26.08,
+          "width": 12.81,
+          "length": 20.85,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 17.7,
+              "y": 46.93,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 24.1,
+          "y": 26.08,
+          "width": 6.4,
+          "length": 20.85,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 27.3,
+              "y": 46.93,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 46.93,
+          "width": 17.69,
+          "length": 15.73,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 8.85,
+              "y": 62.66,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 8.85,
+              "y": 62.66,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 17.69,
+          "y": 46.93,
+          "width": 12.81,
+          "length": 15.73,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 24.1,
+              "y": 62.66,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 30.5,
+              "y": 54.8,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        }
+      ],
+      "stairs": {
+        "x": 24.6,
+        "y": 26.68,
+        "width": 5.4,
+        "length": 19.65,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (5.5')",
+          "x": 0,
+          "y": 0,
+          "width": 35,
+          "length": 5.5
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (4.5')",
+          "x": 30.5,
+          "y": 5.5,
+          "width": 4.5,
+          "length": 57.16
+        }
+      ],
+      "doors": [
+        {
+          "x": 6.71,
+          "y": 19.88,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 21.96,
+          "y": 19.88,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 3.09,
+          "y": 26.08,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 27.4,
+          "y": 26.08,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 5.65,
+          "y": 46.93,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_3"
+        },
+        {
+          "x": 17.7,
+          "y": 46.93,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 27.3,
+          "y": 46.93,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        },
+        {
+          "x": 8.85,
+          "y": 62.66,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 24.1,
+          "y": 62.66,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 6.71,
+          "y": 5.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 21.96,
+          "y": 5.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 30.5,
+          "y": 12.69,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 30.5,
+          "y": 22.98,
+          "length": 2.98,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 8.85,
+          "y": 62.66,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 30.5,
+          "y": 54.8,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 0,
+        "kitchenPosition": "left",
+        "mirrored": false,
+        "splitRatio": 0.44,
+        "bedDepthRatio": 0.36,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 2719.5,
+        "usableAreaSqft": 2202.1,
+        "coveredAreaSqft": 1864.09,
+        "coveragePercent": 68.55
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "10-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-4-1"
+    ],
+    "createdAt": "2026-12-26T08:09:53.132Z",
+    "updatedAt": "2026-12-26T08:09:53.132Z"
+  },
+  {
+    "_id": "naksha_10m_2",
+    "id": "503920a8-2c6a-4fb1-ba4f-1c4759f101b1",
+    "name": "10 Marla Corner Garden Villa — Option 2",
+    "plotSizeMarla": 10,
+    "marlaSqft": 272,
+    "requirements": {
+      "name": "10 Marla Corner Garden Villa",
+      "plotWidth": 35,
+      "plotLength": 77.7,
+      "plotSize": 10,
+      "plotUnit": "marla",
+      "marlaSqft": 272,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "kitchen": true,
+      "livingRoom": true,
+      "drawingRoom": true,
+      "diningRoom": true,
+      "storeRoom": true,
+      "wantsGallery": true,
+      "wantsGarden": true,
+      "parking": "car_porch",
+      "setbacks": {
+        "front": 0,
+        "rear": 5.5,
+        "left": 0,
+        "right": 4.5
+      }
+    },
+    "candidateIndex": 2,
+    "rankScore": 100,
+    "feasibilityStatus": "feasible",
+    "coveredAreaSqft": 1854.68,
+    "usableAreaSqft": 2202.1,
+    "plotAreaSqft": 2719.5,
+    "floorPlanData": {
+      "coordinateConvention": {
+        "units": "feet",
+        "origin": "rear-left plot corner (0, 0)",
+        "xAxis": "left -> right (plot width)",
+        "yAxis": "rear -> front street (plot length; maps to Three.js Z)",
+        "heightAxis": "vertical elevation (maps to Three.js Y)"
+      },
+      "plot": {
+        "width": 35,
+        "length": 77.7,
+        "size": 10,
+        "unit": "marla",
+        "marlaSqft": 272,
+        "areaSqft": 2719.5
+      },
+      "setbacks": {
+        "front": 0,
+        "rear": 5.5,
+        "left": 0,
+        "right": 4.5
+      },
+      "builtEnvelope": {
+        "x": 0,
+        "y": 5.5,
+        "width": 30.5,
+        "length": 56.52
+      },
+      "floorHeight": 9.5,
+      "wallThickness": 0.45,
+      "rooms": [
+        {
+          "id": "porch",
+          "name": "Car Porch",
+          "type": "porch",
+          "x": 19.5,
+          "y": 62.02,
+          "width": 15.5,
+          "length": 15.68,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": [],
+          "hasCar": true,
+          "carCount": 2
+        },
+        {
+          "id": "garden",
+          "name": "Front Garden",
+          "type": "garden",
+          "x": 0,
+          "y": 62.02,
+          "width": 19.5,
+          "length": 15.68,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [],
+          "windows": []
+        },
+        {
+          "id": "bedroom_1",
+          "name": "Master Bedroom",
+          "type": "bedroom",
+          "x": 0,
+          "y": 5.5,
+          "width": 16.17,
+          "length": 15.56,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 8.09,
+              "y": 21.06,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 8.09,
+              "y": 5.5,
+              "length": 4.5,
+              "orientation": "h"
+            }
+          ],
+          "bedSize": "king",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bedroom_2",
+          "name": "Bedroom 2",
+          "type": "bedroom",
+          "x": 16.17,
+          "y": 5.5,
+          "width": 14.33,
+          "length": 15.56,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 23.34,
+              "y": 21.06,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 23.34,
+              "y": 5.5,
+              "length": 4.5,
+              "orientation": "h"
+            },
+            {
+              "x": 30.5,
+              "y": 13.28,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ],
+          "bedSize": "queen",
+          "headboardWall": "rear"
+        },
+        {
+          "id": "bath_1",
+          "name": "Bath 1",
+          "type": "bathroom",
+          "x": 0,
+          "y": 21.06,
+          "width": 6.2,
+          "length": 6.2,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 3.1,
+              "y": 27.26,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "bath_2",
+          "name": "Bath 2",
+          "type": "bathroom",
+          "x": 24.3,
+          "y": 21.06,
+          "width": 6.2,
+          "length": 6.2,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 27.4,
+              "y": 27.26,
+              "orientation": "h",
+              "width": 2.5,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 30.5,
+              "y": 24.16,
+              "length": 2.98,
+              "orientation": "v"
+            }
+          ]
+        },
+        {
+          "id": "bedroom_3",
+          "name": "Bedroom 3",
+          "type": "bedroom",
+          "x": 0,
+          "y": 27.26,
+          "width": 11.29,
+          "length": 18.77,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 5.65,
+              "y": 46.03,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [],
+          "bedSize": "queen",
+          "headboardWall": "left"
+        },
+        {
+          "id": "lounge_1",
+          "name": "TV Lounge & Dining",
+          "type": "lounge",
+          "x": 11.29,
+          "y": 27.26,
+          "width": 12.81,
+          "length": 18.77,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 17.7,
+              "y": 46.03,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "lobby_1",
+          "name": "Stair Lobby",
+          "type": "lobby",
+          "x": 24.1,
+          "y": 27.26,
+          "width": 6.4,
+          "length": 18.77,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 27.3,
+              "y": 46.03,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": []
+        },
+        {
+          "id": "drawing_1",
+          "name": "Drawing Room",
+          "type": "drawing",
+          "x": 0,
+          "y": 46.03,
+          "width": 17.69,
+          "length": 15.99,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 8.85,
+              "y": 62.02,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 8.85,
+              "y": 62.02,
+              "length": 6,
+              "orientation": "h"
+            }
+          ]
+        },
+        {
+          "id": "kitchen_1",
+          "name": "Kitchen",
+          "type": "kitchen",
+          "x": 17.69,
+          "y": 46.03,
+          "width": 12.81,
+          "length": 15.99,
+          "height": 9.5,
+          "rotation": 0,
+          "doors": [
+            {
+              "x": 24.1,
+              "y": 62.02,
+              "orientation": "h",
+              "width": 3.2,
+              "swing": -1
+            }
+          ],
+          "windows": [
+            {
+              "x": 30.5,
+              "y": 54.03,
+              "length": 4.5,
+              "orientation": "v"
+            }
+          ]
+        }
+      ],
+      "stairs": {
+        "x": 24.6,
+        "y": 27.86,
+        "width": 5.4,
+        "length": 17.57,
+        "direction": "up-rear"
+      },
+      "galleries": [
+        {
+          "id": "rear_gallery",
+          "name": "Rear Ventilation Gallery (5.5')",
+          "x": 0,
+          "y": 0,
+          "width": 35,
+          "length": 5.5
+        },
+        {
+          "id": "side_gallery",
+          "name": "Side Gallery (4.5')",
+          "x": 30.5,
+          "y": 5.5,
+          "width": 4.5,
+          "length": 56.52
+        }
+      ],
+      "doors": [
+        {
+          "x": 8.09,
+          "y": 21.06,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 23.34,
+          "y": 21.06,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 3.1,
+          "y": 27.26,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_1"
+        },
+        {
+          "x": 27.4,
+          "y": 27.26,
+          "orientation": "h",
+          "width": 2.5,
+          "swing": -1,
+          "roomId": "bath_2"
+        },
+        {
+          "x": 5.65,
+          "y": 46.03,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "bedroom_3"
+        },
+        {
+          "x": 17.7,
+          "y": 46.03,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lounge_1"
+        },
+        {
+          "x": 27.3,
+          "y": 46.03,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "lobby_1"
+        },
+        {
+          "x": 8.85,
+          "y": 62.02,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 24.1,
+          "y": 62.02,
+          "orientation": "h",
+          "width": 3.2,
+          "swing": -1,
+          "roomId": "kitchen_1"
+        }
+      ],
+      "windows": [
+        {
+          "x": 8.09,
+          "y": 5.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_1"
+        },
+        {
+          "x": 23.34,
+          "y": 5.5,
+          "length": 4.5,
+          "orientation": "h",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 30.5,
+          "y": 13.28,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "bedroom_2"
+        },
+        {
+          "x": 30.5,
+          "y": 24.16,
+          "length": 2.98,
+          "orientation": "v",
+          "roomId": "bath_2"
+        },
+        {
+          "x": 8.85,
+          "y": 62.02,
+          "length": 6,
+          "orientation": "h",
+          "roomId": "drawing_1"
+        },
+        {
+          "x": 30.5,
+          "y": 54.03,
+          "length": 4.5,
+          "orientation": "v",
+          "roomId": "kitchen_1"
+        }
+      ],
+      "metadata": {
+        "generator": "NakshaAI Procedural Constraint Engine v1.0",
+        "variantIndex": 1,
+        "kitchenPosition": "right",
+        "mirrored": false,
+        "splitRatio": 0.53,
+        "bedDepthRatio": 0.39,
+        "disclaimer": "Automated layout candidate. Not certified for legal or municipal construction approval."
+      }
+    },
+    "validationReport": {
+      "status": "feasible",
+      "valid": true,
+      "checks": {
+        "roomsInsidePlot": true,
+        "noRoomOverlaps": true,
+        "minimumDimensionsMet": true,
+        "coveredAreaWithinLimit": true,
+        "setbacksRespected": true,
+        "doorsFeasible": true
+      },
+      "metrics": {
+        "plotAreaSqft": 2719.5,
+        "usableAreaSqft": 2202.1,
+        "coveredAreaSqft": 1854.68,
+        "coveragePercent": 68.2
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Geometric feasibility validation only. Verify against official municipal/PDA building bylaws before construction."
+    },
+    "currentVersion": 1,
+    "tags": [
+      "10-marla",
+      "marla",
+      "peshawar-pda",
+      "variant-4-2"
+    ],
+    "createdAt": "2026-12-26T08:09:53.132Z",
+    "updatedAt": "2026-12-26T08:09:53.132Z"
+  }
+]

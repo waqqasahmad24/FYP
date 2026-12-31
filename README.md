@@ -1,79 +1,79 @@
-# AI-Assisted 3D House Planning - Frontend
+# NakshaAI — AI-Assisted 2D & 3D House Floor-Plan Planning System
 
-A luxury, modern architectural floor planning application tailored to Pakistani residential plot standards (3, 5, 7, and 10 Marla). Built with **React**, **JavaScript**, and **Tailwind CSS**.
+## Architecture
 
----
+```
+React Frontend (frontend/)
+        |
+        | REST API (HTTP/JSON)
+        v
+Node.js + Express Backend (backend/)
+   |                        |
+   v                        v
+PostgreSQL (database/)   Python FastAPI AI Service (ai-model/)
+```
 
-## 🚀 Quick Start
+## Project Structure
 
-To launch the local development server:
+- `frontend/` — React + Vite + Tailwind + Three.js application (all existing UI, 2D Sheet viewer, 3D walk-in viewer, Light/Dark theme preserved).
+  - `src/api/nakshaApi.js` — REST client communicating only with Node.js backend.
+  - `src/utils/floorPlanAdapter.js` — Maps backend coordinate format (`x, y, width, length`) to viewer format (`x, z, w, d`).
+- `backend/` — Node.js + Express.js (JavaScript, CommonJS) backend with Zod validation, Helmet, CORS, rate limiting, `pg` connection pooling, and transactional revision history.
+  - `src/config/` — `env.js`, `db.js`, `migrate.js`
+  - `src/middleware/` — `errorHandler.js`, `validateRequest.js`, `rateLimiter.js`
+  - `src/validators/` — Zod schemas for requirements, plans, AI actions, and feedback
+  - `src/repositories/` — Parameterized PostgreSQL queries (`projects`, `requirements`, `plans`, `plan_revisions`, `feedback`)
+  - `src/engines/` — `floorPlanEngine.js` (procedural + constraint-based) and `validationEngine.js`
+  - `src/services/` — Business logic & FastAPI HTTP client (`aiServiceClient.js`)
+  - `src/controllers/` & `src/routes/` — REST API endpoints documented in `backend/API_DOCS.md`
+  - `tests/workflow.test.js` — Automated 15-step end-to-end test suite
+- `database/` — `schema.sql` and `migrations/001_initial_schema.sql`
+- `ai-model/` — Python FastAPI inference service (`app/main.py`, `app/schemas.py`, `app/adapter.py`), plus `models/`, `training/`, `dataset/`
 
-```bash
-# 1. Start Vite development server
+## Windows Setup Instructions
+
+### 1. PostgreSQL Database
+Install PostgreSQL 15+ (if not installed) and create the `naksha_ai` database:
+```powershell
+psql -U postgres -c "CREATE DATABASE naksha_ai;"
+```
+Configure `backend/.env` (copy from `backend/.env.example`) with your PostgreSQL credentials, then run migrations:
+```powershell
+cd D:\FYP\AI-Assisted-3D-house-planning\backend
+npm install
+npm run migrate
+```
+
+### 2. Node.js + Express Backend
+```powershell
+cd D:\FYP\AI-Assisted-3D-house-planning\backend
 npm run dev
-
-# 2. Build for production
-npm run build
-
-# 3. Preview production build
-npm run preview
 ```
+Runs on `http://localhost:5000`. Health check: `GET http://localhost:5000/api/health`.
 
----
-
-## 📁 Modular Architecture & Editing Guide
-
-All components are cleanly separated into dedicated files so you can easily modify or extend them in the future:
-
+### 3. Python FastAPI AI Service
+```powershell
+cd D:\FYP\AI-Assisted-3D-house-planning\ai-model
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
-src/
-├── constants/
-│   └── plotOptions.js              # Plot specifications (3, 5, 7, 10 Marla), room constraints, questions, dimensions
-├── components/
-│   ├── common/
-│   │   ├── Navbar.jsx              # Navigation header with brand logo & links
-│   │   ├── Footer.jsx              # Architectural footer with bylaws disclaimer
-│   │   ├── CustomSelect.jsx        # Professional luxury dropdown component
-│   │   └── ToggleSwitch.jsx        # Animated switch component
-│   ├── landing/
-│   │   ├── HeroSection.jsx         # "BUILD YOUR DREAM HOUSE WITH US" banner & "Get Started" CTA
-│   │   ├── FeaturesGrid.jsx        # Bylaws and ventilation feature cards
-│   │   └── PlotPreviewCards.jsx    # Visual overview cards for 3, 5, 7, and 10 Marla plots
-│   └── form/
-│       ├── FormHeader.jsx          # "Basic Requirements Form" title & progress bar
-│       ├── PlotSizeSelector.jsx    # Marla plot selector (3, 5, 7, 10 Marla)
-│       ├── GroundFloorRooms.jsx    # Dynamic room buttons strictly adhering to plot constraints
-│       ├── VentilationGallery.jsx  # Air ventilation gallery selector (Yes/No)
-│       ├── GardenSelector.jsx      # 10 Marla garden selector with conflict alert
-│       ├── MarlaSpecificOptions.jsx# Plot-specific fields (porch, kitchen, servant quarter, etc.)
-│       └── RequirementsReviewModal.jsx # Summary modal before 3D generation
-├── pages/
-│   ├── LandingPage.jsx             # Complete landing page
-│   └── RequirementsFormPage.jsx    # Complete Basic Requirements Form page
-├── App.jsx                         # Main page router & application state
-├── main.jsx                        # React root entrypoint
-└── index.css                       # Styling, luxury typography & architectural grid
+Runs on `http://127.0.0.1:8000`. Health check: `GET http://127.0.0.1:8000/health`.
+
+> **Note:** `ai-model/app/adapter.py` is a clearly labeled temporary rule-based development adapter. It is **not** a trained AI model yet. Place your custom-trained model artifacts in `ai-model/models/`.
+
+### 4. React Frontend
+```powershell
+cd D:\FYP\AI-Assisted-3D-house-planning\frontend
+npm install
+npm run dev
 ```
+Runs on `http://localhost:5173`.
 
----
-
-## 🎯 Key Architectural Rules Implemented
-
-1. **3 Marla (20' × 33.75')**:
-   - Rooms strictly capped at **1 or 2 rooms** on the ground floor (3 rooms is impossible).
-   - Tailored fields: Compact car/bike porch, Open American kitchen layout, Independent rental staircase.
-
-2. **5 Marla (25' × 45') & 7 Marla (30' × 52.5')**:
-   - Ground floor rooms support **1, 2, or 3 rooms**.
-   - 5 Marla tailored fields: Sedan car porch, Under-stair powder room, Rear OTS light shaft.
-   - 7 Marla tailored fields: Large SUV porch, Front green planter strip, Wooden sliding drawing/dining partition.
-
-3. **10 Marla (35' × 65')**:
-   - Ground floor rooms support **up to 4 rooms**.
-   - Includes **Garden Selector**: If the user selects "Yes, I Want a Garden", a dynamic alert is displayed:
-     > *"Please select less than 4 rooms on ground floor."*
-   - Includes a one-click button to automatically adjust to 3 rooms for garden compliance.
-   - Tailored fields: 2-Car covered garage, Rooftop servant quarter, Show kitchen + Dirty kitchen.
-
-4. **Ventilation Gallery**:
-   - Integrated option for perimeter air ventilation gallery (open passage) ensuring cross-ventilation and DHA/LDA municipal bylaw conformity.
+### 5. Running the Automated 15-Step Backend Tests
+```powershell
+cd D:\FYP\AI-Assisted-3D-house-planning\backend
+npm test
+```
+Tests run against the actual Express app, Zod validators, generation/validation engines, and `database/schema.sql` SQL statements via `pg-mem` (and a local mock FastAPI server for isolated test runs).
