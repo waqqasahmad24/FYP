@@ -25,6 +25,3 @@ Thumbs.db
 .env
 .env.local
 
-# Keep explanations/ folder tracked as empty on GitHub (only .gitkeep)
-explanations/*
-!explanations/.gitkeep
